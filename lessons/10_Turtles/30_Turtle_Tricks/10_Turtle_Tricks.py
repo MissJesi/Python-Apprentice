@@ -11,10 +11,17 @@ turtle.setup(600,600,0,0)               # Set the size of the window
 
 tina = turtle.Turtle()                  # Create a turtle named tina
 
-# Use tina.forward() and tina.left() to draw a triangle
-# Make each side of the triangle a different color with 
-# tina.pencolor()
+tina.pencolor('green')                   # Set the pen color to blue
+tina.forward(150)                       # Move tina forward by the forward distance
+tina.right(240)                          # Turn tina right a quarter turn
 
-... # Your code here
+tina.pencolor('green')                    # Set the pen color to red
+tina.forward(150)                       # Continue the last two steps three more times
+tina.right(240)                          # to draw a square
+
+tina.pencolor('green')                  # Set the pen color to green
+tina.forward(150)
+tina.right(240)
+               
 
 turtle.exitonclick()                    # Close the window when we click on it
